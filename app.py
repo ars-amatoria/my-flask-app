@@ -20,6 +20,15 @@ def calculate():
     rent = float(request.form["rent"])
     time = float(request.form["time"])
     if value > rent * time * 12:
-        return "<h1>Renting is cheaper than buying</h1>"
+        return f"""
+        <h1>Renting is cheaper than buying</h1>
+        <p>Total rent: {rent*time*12}<br>
+        Buying cost: {value})</p>"""
     else:
-        return "<h1>Buying is cheaper than renting</h1>"
+        return f"""
+        <h1>Buying is cheaper than renting</h1>
+        <p>Buying cost: {value}<br>
+        Total rent: {rent*time*12}<p>"""
+    
+if __name__ == "__main__":
+    app.run(debug=True)
