@@ -23,7 +23,7 @@ def calculate():
         return f"""
         <h1>Renting is cheaper than buying</h1>
         <p>Total rent: {rent*time*12}<br>
-        Buying cost: {value})</p>"""
+        Buying cost: {value}</p>"""
     else:
         return f"""
         <h1>Buying is cheaper than renting</h1>
@@ -31,4 +31,4 @@ def calculate():
         Total rent: {rent*time*12}<p>"""
     
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run()
